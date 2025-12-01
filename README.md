@@ -1,2 +1,2 @@
-# FFVCD-AP-Tracker
-Poor attempt at fixing Seto's handiwork
+# FFV-Career-Day-AP
+PopTracker Pack for Final Fantasy 5 Career Day (AP)
