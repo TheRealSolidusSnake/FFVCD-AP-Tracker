@@ -89,7 +89,6 @@ function onClear(slot_data)
             obj.CurrentStage = val
         end
     end
-  
 
     local starting_crystals = slot_data["starting crystals"]
     
